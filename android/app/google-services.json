@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389014134897",
+    "project_id": "smart-expiry-tracker-98fa0",
+    "storage_bucket": "smart-expiry-tracker-98fa0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389014134897:android:067d42343ea9e3413dfbd0",
+        "android_client_info": {
+          "package_name": "com.example.smart_expiry_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmehcmM-cG-G1vMUvkAT3C_kLCm99mDAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
